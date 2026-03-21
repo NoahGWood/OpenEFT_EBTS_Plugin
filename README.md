@@ -1,20 +1,4 @@
-Nice choice — **`OpenEFT_EBTS_Plugin`** is clean, serious, and spec-forward. That name will age *very* well.
 
-Below is a **ready-to-drop repo description + README.md** you can commit as-is. I’ve written it in a tone that works for **developers, auditors, and agencies** without being stiff.
-
----
-
-## 📦 Repository Description (GitHub “About”)
-
-> **EBTS (CJIS) rules and validation plugin for OpenEFT, powered by NIEM XML IEPDs, IEPForge, and NXSD.**
->
-> This plugin provides authoritative, schema-driven enforcement of FBI EBTS / CJIS data rules using official XML IEPDs as the source of truth.
-
----
-
-## 📘 `README.md`
-
-```markdown
 # OpenEFT_EBTS_Plugin
 
 **EBTS / CJIS rules and validation plugin for OpenEFT**
@@ -25,7 +9,7 @@ Rather than hardcoding field rules, constraints, and validation logic, this plug
 
 ---
 
-## 🎯 Goals
+## Goals
 
 - Enforce **EBTS / CJIS rules** accurately and consistently
 - Use **official XML IEPDs** as the canonical rule source
@@ -35,7 +19,7 @@ Rather than hardcoding field rules, constraints, and validation logic, this plug
 
 ---
 
-## 🧠 Architecture Overview
+## Architecture Overview
 
 ```
 
@@ -53,7 +37,7 @@ Rule Graph / Constraints
 ▼
 OpenEFT Validation Pipeline
 
-````
+```
 
 ### Key Concepts
 
@@ -64,7 +48,7 @@ OpenEFT Validation Pipeline
 
 ---
 
-## 🧩 Responsibilities
+## Responsibilities
 
 This plugin is responsible for:
 
@@ -79,7 +63,7 @@ This plugin is responsible for:
 
 ---
 
-## 🚫 Non-Goals
+## Non-Goals
 
 This plugin does **not**:
 
@@ -90,20 +74,9 @@ This plugin does **not**:
 
 ---
 
-## 🔌 Integration with OpenEFT
+## Integration with OpenEFT
 
-The plugin is designed to slot into OpenEFT’s validation and processing pipeline:
-
-```cpp
-OpenEFT::RegisterPlugin(OpenEFT_EBTS_Plugin);
-````
-
-Typical usage:
-
-```cpp
-EBTSValidator validator;
-ValidationResult result = validator.Validate(transaction);
-```
+The plugin is designed to slot into OpenEFT’s validation and processing pipeline
 
 ---
 
@@ -133,7 +106,7 @@ OpenEFT_EBTS_Plugin/
 
 ---
 
-## 🔍 Versioning Strategy
+## Versioning Strategy
 
 * Plugin versions track **EBTS specification compatibility**
 * EBTS revisions are treated as **data updates**, not code rewrites
@@ -157,7 +130,7 @@ Plugin v2.0.0 → EBTS 12.0
 
 ---
 
-## 🛡️ Compliance & Auditability
+## Compliance & Auditability
 
 * Rules are traceable back to specific IEPD/XSD sources
 * No opaque or undocumented validation logic
@@ -165,13 +138,13 @@ Plugin v2.0.0 → EBTS 12.0
 
 ---
 
-## 📄 License
+## License
 
 This plugin is licensed under the same terms as OpenEFT unless otherwise noted.
 
 ---
 
-## 🤝 Related Projects
+## Related Projects
 
 * **OpenEFT** – Core transaction and validation framework
 * **NXSD** – XSD parsing and schema processing engine
@@ -179,7 +152,7 @@ This plugin is licensed under the same terms as OpenEFT unless otherwise noted.
 
 ---
 
-## 📬 Status
+## Status
 
 **Active development**
 
@@ -188,16 +161,3 @@ Initial focus:
 * EBTS 11.x
 * Core transaction types
 * Structural and semantic rule enforcement
-
-```
-
----
-
-If you want, next we can:
-- Define the **plugin manifest JSON**
-- Write the **CMakeLists.txt**
-- Formalize the **IEPD → RuleGraph model**
-- Draft a **CJIS-facing technical whitepaper** using this same language
-
-This repo already *sounds* like something that belongs in a government codebase — that’s a good sign.
-```
