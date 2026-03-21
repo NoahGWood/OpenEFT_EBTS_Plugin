@@ -5,9 +5,9 @@ BUILD_DIR="${1:-build}"
 
 
 FILES=$(git ls-files \
-  'NTemplate/src/**/*.cpp' \
-  'NTemplate/include/**/*.h' \
-  'NTemplate/tests/**/*.cpp' \
+  'openeft-ebts-plugin/src/**/*.cpp' \
+  'openeft-ebts-plugin/include/**/*.h' \
+  'openeft-ebts-plugin/tests/**/*.cpp' \
 )
 
 clang-tidy-14 \

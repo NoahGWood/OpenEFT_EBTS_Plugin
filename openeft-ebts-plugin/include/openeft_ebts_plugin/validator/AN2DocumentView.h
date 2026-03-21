@@ -1,0 +1,34 @@
+#pragma once
+#include <nnist/nnist.h>
+#include <openeft_ebts_plugin/validator/DocumentView.h>
+
+namespace OpenEFT::validator {
+
+    class AN2DocumentView : public DocumentView {
+      public:
+        explicit AN2DocumentView(const nnist::File& f) : m_File(f) {}
+
+        std::vector<nnist::Record> Records() const override {
+            return m_File.records;
+        }
+        std::vector<nnist::Field> Fields(uint16_t record) const override {
+            for (auto& r : m_File.records) {
+                if (r.type == record) {
+                    return r.fields;
+                }
+            }
+            return {};
+        }
+        uint32_t RecordCount(uint16_t record_type) const override;
+        uint32_t FieldCount(uint16_t record_type,
+                            uint16_t field_id) const override;
+
+        void ForEachFieldInstance(
+            uint16_t record_type, uint16_t field_id,
+            const std::function<void(FieldInstanceView)>& fn) const override;
+
+      private:
+        const nnist::File& m_File;
+    };
+
+}  // namespace OpenEFT::validator

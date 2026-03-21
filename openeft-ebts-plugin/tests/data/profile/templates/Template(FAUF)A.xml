@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Transaction xmlns="urn:test">
+  <!-- EBTS: 1.001 -->
+  <PersonName>John Doe</PersonName>
+
+  <!-- EBTS: 2.005 -->
+  <PersonDOB>1990-01-01</PersonDOB>
+</Transaction>

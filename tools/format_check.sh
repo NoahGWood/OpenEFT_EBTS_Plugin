@@ -2,9 +2,9 @@
 set -euo pipefail
 
 FILES=$(git ls-files \
-  'NTemplate/src/**/*.cpp' \
-  'NTemplate/include/**/*.h' \
-  'NTemplate/tests/**/*.cpp' \
+  'openeft-ebts-plugin/src/**/*.cpp' \
+  'openeft-ebts-plugin/include/**/*.h' \
+  'openeft-ebts-plugin/tests/**/*.cpp' \
 )
 
 if [ -z "$FILES" ]; then

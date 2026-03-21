@@ -1,3 +1,18 @@
 [submodule "vendor/NTest"]
 	path = vendor/NTest
 	url = https://github.com/NoahGWood/NTest
+[submodule "vendor/NXSD"]
+	path = vendor/NXSD
+	url = https://github.com/NoahGWood/NXSD
+[submodule "vendor/IEPForge"]
+	path = vendor/IEPForge
+	url = https://github.com/NoahGWood/IEPForge
+[submodule "vendor/tinyxml2"]
+	path = vendor/tinyxml2
+	url = https://github.com/leethomason/tinyxml2.git
+[submodule "vendor/NNIST"]
+	path = vendor/NNIST
+	url = https://github.com/NoahGWood/NNIST
+[submodule "vendor/yaml"]
+	path = vendor/yaml
+	url = https://github.com/jbeder/yaml-cpp.git

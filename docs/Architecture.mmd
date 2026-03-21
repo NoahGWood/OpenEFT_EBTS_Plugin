@@ -1,0 +1,73 @@
+flowchart TD
+
+    %% ======================
+    %% Spec Layer
+    %% ======================
+    subgraph Spec_Layer["Specification Layer"]
+        XSD["XSD Schemas"]
+        Templates["IEP Sample XML Templates"]
+        Comments["EBTS Comment Metadata"]
+    end
+
+    %% ======================
+    %% Parsing Layer
+    %% ======================
+    subgraph Parsing_Layer["Schema & Template Parsing"]
+        SchemaLoader["nxsd::SchemaLoader"]
+        SchemaRegistry["nxsd::SchemaRegistry"]
+        Walker["iep::Walker"]
+        AnnotationStore["EbtsAnnotStore"]
+        PresenceDB["PresenceDB"]
+    end
+
+    %% ======================
+    %% Rule Compilation
+    %% ======================
+    subgraph Rule_Compilation["Transaction Rule Compilation"]
+        Builder["TransactionRuleBuilder"]
+        BaseRules["CompiledTransactionRuleSet (BASE)"]
+    end
+
+    %% ======================
+    %% Override Layer
+    %% ======================
+    subgraph Override_Layer["Profile Override Layer"]
+        OverrideConfig["TransactionOverride / FieldOverride"]
+        OverrideEngine["ApplyOverrides()"]
+        FinalRules["CompiledTransactionRuleSet (FINAL)"]
+    end
+
+    %% ======================
+    %% Runtime Layer
+    %% ======================
+    subgraph Runtime["Runtime Validation & UI"]
+        Validator["TransactionValidator"]
+        DocumentView["DocumentView (AN2 / NNIST)"]
+        Diagnostics["Diagnostics"]
+        FormGenerator["Form Generator"]
+    end
+
+    %% Flow connections
+    XSD --> SchemaLoader
+    Templates --> Walker
+    Comments --> Walker
+
+    SchemaLoader --> SchemaRegistry
+    SchemaRegistry --> Builder
+
+    Walker --> AnnotationStore
+    Walker --> PresenceDB
+
+    AnnotationStore --> Builder
+    PresenceDB --> Builder
+
+    Builder --> BaseRules
+    BaseRules --> OverrideEngine
+    OverrideConfig --> OverrideEngine
+    OverrideEngine --> FinalRules
+
+    FinalRules --> Validator
+    DocumentView --> Validator
+    Validator --> Diagnostics
+
+    FinalRules --> FormGenerator

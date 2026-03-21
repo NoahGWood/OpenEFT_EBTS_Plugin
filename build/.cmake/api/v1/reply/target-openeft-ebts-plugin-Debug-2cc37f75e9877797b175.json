@@ -1,0 +1,204 @@
+{
+	"archive" : {},
+	"artifacts" : 
+	[
+		{
+			"path" : "openeft-ebts-plugin/libopeneft-ebts-plugin.a"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"target_link_libraries",
+			"target_include_directories"
+		],
+		"files" : 
+		[
+			"openeft-ebts-plugin/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 2,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 10,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 6,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -std=gnu++23"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 2,
+					"define" : "TINYXML2_DEBUG"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "YAML_CPP_STATIC_DEFINE"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "_FILE_OFFSET_BITS=64"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 3,
+					"path" : "/home/noah/Desktop/Projects/OpenEFT_EBTS_Plugin/openeft-ebts-plugin/include"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/noah/Desktop/Projects/OpenEFT_EBTS_Plugin/vendor/yaml/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/noah/Desktop/Projects/OpenEFT_EBTS_Plugin/vendor/NXSD/nxsd/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/noah/Desktop/Projects/OpenEFT_EBTS_Plugin/vendor/IEPForge/IEPForge/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/noah/Desktop/Projects/OpenEFT_EBTS_Plugin/vendor/tinyxml2"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/noah/Desktop/Projects/OpenEFT_EBTS_Plugin/vendor/NNIST/nnist/include"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					2
+				],
+				"standard" : "23"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "nnist::@dda35b2a4e2116e3206a"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "tinyxml2::@c9637886b91310100dbe"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "nxsd::@13b9023ccdd443c692ee"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "IEPForge::@68b0a0f72ee33c48715a"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "yaml-cpp::@3658f8331d1503c74e08"
+		}
+	],
+	"id" : "openeft-ebts-plugin::@13945e59d89e977d76c4",
+	"name" : "openeft-ebts-plugin",
+	"nameOnDisk" : "libopeneft-ebts-plugin.a",
+	"paths" : 
+	{
+		"build" : "openeft-ebts-plugin",
+		"source" : "openeft-ebts-plugin"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "openeft-ebts-plugin/src/Profile.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "openeft-ebts-plugin/src/main.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "openeft-ebts-plugin/src/rules/Helpers.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "openeft-ebts-plugin/src/rules/RuleBuilder.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "openeft-ebts-plugin/src/validator/AN2DocumentView.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "openeft-ebts-plugin/src/validator/TransactionValidator.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}

@@ -1,0 +1,6 @@
+==> Configuring openeft-ebts-plugin (Linux)...
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/noah/Desktop/Projects/OpenEFT_EBTS_Plugin/build-linux
+==> Building openeft-ebts-plugin for Linux...
+ninja: build stopped: interrupted by user.

@@ -1,0 +1,136 @@
+{
+	"archive" : {},
+	"artifacts" : 
+	[
+		{
+			"path" : "vendor/IEPForge/IEPForge/libIEPForge.a"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"target_link_libraries",
+			"target_include_directories"
+		],
+		"files" : 
+		[
+			"vendor/IEPForge/IEPForge/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 2,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 10,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 6,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -std=gnu++23"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 2,
+					"define" : "TINYXML2_DEBUG"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "_FILE_OFFSET_BITS=64"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 3,
+					"path" : "/home/noah/Desktop/Projects/OpenEFT_EBTS_Plugin/vendor/IEPForge/IEPForge/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/noah/Desktop/Projects/OpenEFT_EBTS_Plugin/vendor/tinyxml2"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/noah/Desktop/Projects/OpenEFT_EBTS_Plugin/vendor/NXSD/nxsd/include"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "23"
+			},
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "tinyxml2::@c9637886b91310100dbe"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "nxsd::@13b9023ccdd443c692ee"
+		}
+	],
+	"id" : "IEPForge::@68b0a0f72ee33c48715a",
+	"name" : "IEPForge",
+	"nameOnDisk" : "libIEPForge.a",
+	"paths" : 
+	{
+		"build" : "vendor/IEPForge/IEPForge",
+		"source" : "vendor/IEPForge/IEPForge"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "vendor/IEPForge/IEPForge/src/Walker.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}

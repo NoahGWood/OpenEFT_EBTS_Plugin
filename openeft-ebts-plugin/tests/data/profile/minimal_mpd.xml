@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Catalog>
+
+  <XMLSchemaDocument c:pathURI="schemas/minimal.xsd"/>
+
+  <IEPSampleXMLDocument c:pathURI="templates/*">
+				<nc:DescriptionText>Investigation Service Templates</nc:DescriptionText>
+  </IEPSampleXMLDocument>
+
+</Catalog>

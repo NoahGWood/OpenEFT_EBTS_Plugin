@@ -1,8 +1,8 @@
 #!/bin/bash
 
 # 1. Variables - Match your template exactly
-OLD="NTemplate"
-CORE="NTemplate"
+OLD="openeft-ebts-plugin"
+CORE="openeft-ebts-plugin"
 
 read -p "Enter new project name: " NEW
 
@@ -17,8 +17,8 @@ find . -type f -not -path '*/.*' -not -path '*/vendor/*' -exec sed -i "s/$CORE/$
 find . -type f -not -path '*/.*' -not -path '*/vendor/*' -exec sed -i '' "s/$CORE/$NEW/g" {} +
 
 echo "Phase 2: Renaming folders and files (Deepest first)..."
-# We use -depth to ensure we rename include/NTemplate/NTemplate.h 
-# BEFORE we rename the include/NTemplate folder itself.
+# We use -depth to ensure we rename include/openeft-ebts-plugin/openeft-ebts-plugin.h 
+# BEFORE we rename the include/openeft-ebts-plugin folder itself.
 echo "Phase 2: Renaming folders (skipping vendor/)..."
 # -depth ensures children are renamed before parents
 # -prune is used here to prevent find from even entering the vendor directory

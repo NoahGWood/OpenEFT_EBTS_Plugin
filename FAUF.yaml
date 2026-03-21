@@ -1,0 +1,1624 @@
+transaction:
+  name: FAUF
+  records:
+    - record_type: 1
+      fields:
+        - record_type: 1
+          field_id: 2
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 1
+          field_id: 3
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 1
+          field_id: 5
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 1
+          field_id: 6
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 1
+          field_id: 7
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 1
+          field_id: 8
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 1
+          field_id: 9
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 1
+          field_id: 10
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 1
+          field_id: 11
+          presence: 2
+          type: 3
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 1
+          field_id: 12
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 1
+          field_id: 13
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 1
+          field_id: 14
+          presence: 1
+          type: 10
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 1
+          field_id: 16
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 99
+          subfields:
+            []
+        - record_type: 1
+          field_id: 17
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+    - record_type: 2
+      fields:
+        - record_type: 2
+          field_id: 2
+          presence: 2
+          type: 1
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 5
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 6
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 7
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 9
+          subfields:
+            []
+        - record_type: 2
+          field_id: 9
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 14
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 5
+          subfields:
+            []
+        - record_type: 2
+          field_id: 16
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 4
+          subfields:
+            []
+        - record_type: 2
+          field_id: 17
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 4
+          subfields:
+            []
+        - record_type: 2
+          field_id: 18
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 19
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 10
+          subfields:
+            []
+        - record_type: 2
+          field_id: 20
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 22
+          presence: 1
+          type: 4
+          min_occurs: 1
+          max_occurs: 5
+          subfields:
+            []
+        - record_type: 2
+          field_id: 26
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 10
+          subfields:
+            []
+        - record_type: 2
+          field_id: 27
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 29
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 37
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 38
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 39
+          presence: 1
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 40
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 41
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 42
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 67
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 70
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 73
+          presence: 1
+          type: 4
+          min_occurs: 1
+          max_occurs: 3
+          subfields:
+            []
+        - record_type: 2
+          field_id: 74
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 84
+          presence: 2
+          type: 1
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 96
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 98
+          presence: 1
+          type: 1
+          min_occurs: 0
+          max_occurs: 10
+          subfields:
+            []
+        - record_type: 2
+          field_id: 2015
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 2037
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1000
+          subfields:
+            []
+        - record_type: 2
+          field_id: 2040
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 40
+          subfields:
+            []
+        - record_type: 2
+          field_id: 2058
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 2062
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 2063
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 2064
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 2065
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 2070
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 2
+          field_id: 2071
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+    - record_type: 10
+      fields:
+        - record_type: 10
+          field_id: 3
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 4
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 5
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 6
+          presence: 2
+          type: 1
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 7
+          presence: 1
+          type: 1
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 8
+          presence: 2
+          type: 1
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 9
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 10
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 14
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 15
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 16
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 17
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 18
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 19
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 3
+          subfields:
+            []
+        - record_type: 10
+          field_id: 20
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 21
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 22
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 9
+          subfields:
+            []
+        - record_type: 10
+          field_id: 23
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 24
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 9
+          subfields:
+            []
+        - record_type: 10
+          field_id: 25
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 29
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 88
+          subfields:
+            []
+        - record_type: 10
+          field_id: 31
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 88
+          subfields:
+            []
+        - record_type: 10
+          field_id: 33
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 12
+          subfields:
+            []
+        - record_type: 10
+          field_id: 38
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 39
+          presence: 1
+          type: 1
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 40
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 3
+          subfields:
+            []
+        - record_type: 10
+          field_id: 41
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 43
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 44
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 18
+          subfields:
+            []
+        - record_type: 10
+          field_id: 45
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 16
+          subfields:
+            []
+        - record_type: 10
+          field_id: 903
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 996
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 10
+          field_id: 999
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+    - record_type: 14
+      fields:
+        - record_type: 14
+          field_id: 4
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 14
+          field_id: 12
+          presence: 1
+          type: 1
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 14
+          field_id: 14
+          presence: 1
+          type: 1
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 14
+          field_id: 15
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 12
+          subfields:
+            []
+        - record_type: 14
+          field_id: 18
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 5
+          subfields:
+            []
+        - record_type: 14
+          field_id: 21
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 5
+          subfields:
+            []
+        - record_type: 14
+          field_id: 22
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 5
+          subfields:
+            []
+        - record_type: 14
+          field_id: 23
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 5
+          subfields:
+            []
+        - record_type: 14
+          field_id: 24
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 5
+          subfields:
+            []
+        - record_type: 14
+          field_id: 25
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 5
+          subfields:
+            []
+        - record_type: 14
+          field_id: 26
+          presence: 1
+          type: 1
+          min_occurs: 0
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 14
+          field_id: 200
+          presence: 2
+          type: 4
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+    - record_type: 15
+      fields:
+        - record_type: 15
+          field_id: 13
+          presence: 2
+          type: 1
+          min_occurs: 1
+          max_occurs: 1
+          subfields:
+            []
+        - record_type: 15
+          field_id: 18
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 9
+          subfields:
+            []
+        - record_type: 15
+          field_id: 24
+          presence: 1
+          type: 4
+          min_occurs: 0
+          max_occurs: 9
+          subfields:
+            []
+records:
+  - record_type: 1
+    fields:
+      - record_type: 1
+        field_id: 2
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 1
+        field_id: 3
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 1
+        field_id: 5
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 1
+        field_id: 6
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 1
+        field_id: 7
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 1
+        field_id: 8
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 1
+        field_id: 9
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 1
+        field_id: 10
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 1
+        field_id: 11
+        presence: 2
+        type: 3
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 1
+        field_id: 12
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 1
+        field_id: 13
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 1
+        field_id: 14
+        presence: 1
+        type: 10
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 1
+        field_id: 16
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 99
+        subfields:
+          []
+      - record_type: 1
+        field_id: 17
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+  - record_type: 2
+    fields:
+      - record_type: 2
+        field_id: 2
+        presence: 2
+        type: 1
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 5
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 6
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 7
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 9
+        subfields:
+          []
+      - record_type: 2
+        field_id: 9
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 14
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 5
+        subfields:
+          []
+      - record_type: 2
+        field_id: 16
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 4
+        subfields:
+          []
+      - record_type: 2
+        field_id: 17
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 4
+        subfields:
+          []
+      - record_type: 2
+        field_id: 18
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 19
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 10
+        subfields:
+          []
+      - record_type: 2
+        field_id: 20
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 22
+        presence: 1
+        type: 4
+        min_occurs: 1
+        max_occurs: 5
+        subfields:
+          []
+      - record_type: 2
+        field_id: 26
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 10
+        subfields:
+          []
+      - record_type: 2
+        field_id: 27
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 29
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 37
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 38
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 39
+        presence: 1
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 40
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 41
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 42
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 67
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 70
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 73
+        presence: 1
+        type: 4
+        min_occurs: 1
+        max_occurs: 3
+        subfields:
+          []
+      - record_type: 2
+        field_id: 74
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 84
+        presence: 2
+        type: 1
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 96
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 98
+        presence: 1
+        type: 1
+        min_occurs: 0
+        max_occurs: 10
+        subfields:
+          []
+      - record_type: 2
+        field_id: 2015
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 2037
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1000
+        subfields:
+          []
+      - record_type: 2
+        field_id: 2040
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 40
+        subfields:
+          []
+      - record_type: 2
+        field_id: 2058
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 2062
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 2063
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 2064
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 2065
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 2070
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 2
+        field_id: 2071
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+  - record_type: 10
+    fields:
+      - record_type: 10
+        field_id: 3
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 4
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 5
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 6
+        presence: 2
+        type: 1
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 7
+        presence: 1
+        type: 1
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 8
+        presence: 2
+        type: 1
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 9
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 10
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 14
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 15
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 16
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 17
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 18
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 19
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 3
+        subfields:
+          []
+      - record_type: 10
+        field_id: 20
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 21
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 22
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 9
+        subfields:
+          []
+      - record_type: 10
+        field_id: 23
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 24
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 9
+        subfields:
+          []
+      - record_type: 10
+        field_id: 25
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 29
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 88
+        subfields:
+          []
+      - record_type: 10
+        field_id: 31
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 88
+        subfields:
+          []
+      - record_type: 10
+        field_id: 33
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 12
+        subfields:
+          []
+      - record_type: 10
+        field_id: 38
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 39
+        presence: 1
+        type: 1
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 40
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 3
+        subfields:
+          []
+      - record_type: 10
+        field_id: 41
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 43
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 44
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 18
+        subfields:
+          []
+      - record_type: 10
+        field_id: 45
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 16
+        subfields:
+          []
+      - record_type: 10
+        field_id: 903
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 996
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 10
+        field_id: 999
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+  - record_type: 14
+    fields:
+      - record_type: 14
+        field_id: 4
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 14
+        field_id: 12
+        presence: 1
+        type: 1
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 14
+        field_id: 14
+        presence: 1
+        type: 1
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 14
+        field_id: 15
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 12
+        subfields:
+          []
+      - record_type: 14
+        field_id: 18
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 5
+        subfields:
+          []
+      - record_type: 14
+        field_id: 21
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 5
+        subfields:
+          []
+      - record_type: 14
+        field_id: 22
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 5
+        subfields:
+          []
+      - record_type: 14
+        field_id: 23
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 5
+        subfields:
+          []
+      - record_type: 14
+        field_id: 24
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 5
+        subfields:
+          []
+      - record_type: 14
+        field_id: 25
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 5
+        subfields:
+          []
+      - record_type: 14
+        field_id: 26
+        presence: 1
+        type: 1
+        min_occurs: 0
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 14
+        field_id: 200
+        presence: 2
+        type: 4
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+  - record_type: 15
+    fields:
+      - record_type: 15
+        field_id: 13
+        presence: 2
+        type: 1
+        min_occurs: 1
+        max_occurs: 1
+        subfields:
+          []
+      - record_type: 15
+        field_id: 18
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 9
+        subfields:
+          []
+      - record_type: 15
+        field_id: 24
+        presence: 1
+        type: 4
+        min_occurs: 0
+        max_occurs: 9
+        subfields:
+          []
